@@ -7,7 +7,10 @@ public class AtraccionMecanica extends Atraccion {
             
             private double velocidadMaxima;
 
-    public AtraccionMecanica(double velocidadMaxima, int idAtraccion, String nombre, int capacidadMaxima, double costoMantenimientoMensual, int anioInstalacion, Fabricante fabricante) {
+    public AtraccionMecanica(int idAtraccion, String nombre,
+        int capacidadMaxima, double costoMantenimientoMensual,
+        int anioInstalacion, Fabricante fabricante,
+        double velocidadMaxima) {
         super(idAtraccion, nombre, capacidadMaxima, costoMantenimientoMensual, anioInstalacion, fabricante);
         this.velocidadMaxima = velocidadMaxima;
     }

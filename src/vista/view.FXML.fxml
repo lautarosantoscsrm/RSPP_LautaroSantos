@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefWidth="960" prefHeight="680"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="vista.ViewController">
+    <children>
+
+        <Label text="Gestion de atracciones"
+               layoutX="25" layoutY="15"/>
+
+        <Label text="ID" layoutX="25" layoutY="60"/>
+        <TextField fx:id="txtId"
+                   layoutX="160" layoutY="55" prefWidth="270"/>
+
+        <Label text="Nombre" layoutX="25" layoutY="105"/>
+        <TextField fx:id="txtNombre"
+                   layoutX="160" layoutY="100" prefWidth="270"/>
+
+        <Label text="Capacidad maxima" layoutX="25" layoutY="150"/>
+        <TextField fx:id="txtCapacidad"
+                   layoutX="160" layoutY="145" prefWidth="270"/>
+
+        <Label text="Costo mensual" layoutX="480" layoutY="60"/>
+        <TextField fx:id="txtCosto"
+                   layoutX="655" layoutY="55" prefWidth="270"/>
+
+        <Label text="Año de instalacion" layoutX="480" layoutY="105"/>
+        <TextField fx:id="txtAnio"
+                   layoutX="655" layoutY="100" prefWidth="270"/>
+
+        <Label fx:id="lblExtra" text="Velocidad maxima (km/h)"
+               layoutX="480" layoutY="150"/>
+        <TextField fx:id="txtExtra"
+                   layoutX="655" layoutY="145" prefWidth="270"/>
+
+        <Label text="Fabricante" layoutX="25" layoutY="200"/>
+        <ComboBox fx:id="cmbFabricante"
+                  layoutX="160" layoutY="195" prefWidth="270"
+                  promptText="Seleccione fabricante"/>
+
+        <Label text="Tipo" layoutX="480" layoutY="200"/>
+        <ComboBox fx:id="cmbTipo"
+                  layoutX="655" layoutY="195" prefWidth="270"
+                  onAction="#cambiarTipo"/>
+
+        <Button text="Nuevo" onAction="#nuevo"
+                layoutX="25" layoutY="250" prefWidth="135"/>
+        <Button text="Agregar" onAction="#agregar"
+                layoutX="178" layoutY="250" prefWidth="135"/>
+        <Button text="Modificar" onAction="#modificar"
+                layoutX="331" layoutY="250" prefWidth="135"/>
+        <Button text="Eliminar" onAction="#eliminar"
+                layoutX="484" layoutY="250" prefWidth="135"/>
+        <Button text="Listar" onAction="#listar"
+                layoutX="637" layoutY="250" prefWidth="135"/>
+        <Button text="Guardar" onAction="#guardar"
+                layoutX="790" layoutY="250" prefWidth="135"/>
+
+        <Label text="Seleccione una atraccion para modificarla o eliminarla"
+               layoutX="25" layoutY="300"/>
+
+        <ListView fx:id="lstAtracciones"
+                  layoutX="25" layoutY="325"
+                  prefWidth="900" prefHeight="210"
+                  onMouseClicked="#seleccionar"
+                  onKeyReleased="#seleccionar"/>
+
+        <Button text="Exportar alta capacidad" onAction="#exportar"
+                layoutX="25" layoutY="555" prefWidth="230"/>
+
+        <Button text="Ver atracciones de alta capacidad"
+                onAction="#verAltaCapacidad"
+                layoutX="275" layoutY="555" prefWidth="300"/>
+
+        <Button text="Ver costo total de mantenimiento"
+                onAction="#verCostoTotal"
+                layoutX="595" layoutY="555" prefWidth="330"/>
+
+        <Label fx:id="lblMensaje" text="Mensajes"
+               layoutX="25" layoutY="610"
+               prefWidth="900" wrapText="true"/>
+
+    </children>
+</AnchorPane>
